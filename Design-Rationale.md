@@ -2,7 +2,7 @@
 
 ## Ambient light rejection: 
 
-Since the particles are recognized by the amount of light they scatter, the sensing volume needs to be entirely dark, except for the laser.  Ambient light on the photodiode can throw off the measurements and produce incorrect particle counts. To prevent ambient light from directly entering the sensing volume, the air follows a circuitous route to enter and exit the air channel. The ‘analog cap’ on top of the circuit boards further prevents light from hitting the top of the photodiode.  
+Since the particles are recognized by the amount of light they scatter, the sensing volume needs to be entirely dark, except for the laser.  Ambient light on the photodiode can saturate the amplified photodiode signal and produce incorrect particle counts. To prevent ambient light from directly entering the sensing volume, the air follows a circuitous route to enter and exit the air channel. The ‘analog cap’ on top of the circuit boards further prevents light from hitting the top of the photodiode.  
 
 
 ## ‘Nice’ air flow: 
