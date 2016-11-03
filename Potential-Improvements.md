@@ -8,11 +8,11 @@ Many improvements can still be made on the sensor:
 * Push all components on the pcb away from the edge, to have less complicated lip on the lid
 * Microcontroller IC on board rather than pre-certified module
 * Reduce power consumption/find leaks (currently 2mA sleeping, but should be lower)
-* GPIO leaks power through pull-up resistor for open drain output.
+* Open drain GPIO leaks power through pull-up resistor.
 
 ## Mechanical
 * Design a jig to help with finding the focal length of the laser. Maybe something that mates with the hole under the photodiode? 
-* Alternate ways for fixturing the laser? (modeling how much misalignment between the photodiode and laser the sensor can tolerate, and pick a suitable/cost effective solution) 
+* Alternate ways for fixturing the laser accurately? (modeling how much misalignment between the photodiode and laser the sensor can tolerate, and pick a suitable/cost effective solution) 
 * Specing out alternate lasers with fixed focal length
 * Way other than shims to keep the inside channel stationary with respect to the outside case? 
 
