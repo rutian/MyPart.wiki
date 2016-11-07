@@ -13,6 +13,6 @@ We wanted the device to be as small as possible. After numerous iterations, this
 
 ## Alignment
 
-The photodiode and laser are directly referenced to the PCB to minimize other sources of alignment error. The laser mount is held in via dowel pins that mate to holes on the PCB. To prevent over-constraining the assembly, a small flexure is used for one of the dowel pins. Though a pin and a slot configuration can be used instead on the PCB, this is not available from all board houses. The photodiode is a ‘reverse gullwing package’, meaning that it looks down through a hole on the pcb. This allows the board to be soldered as a single sided PCB.
+The photodiode and laser are directly referenced to the PCB to minimize other sources of alignment error. The laser mount is held in via dowel pins that mate to holes on the PCB. To prevent over-constraining the assembly, one of the holes for a dowel pin is connected to the laser mount via a small flexure. Though a pin and a slot configuration can be used instead on the PCB, this is not available from all board houses. The photodiode is a ‘reverse gullwing package’, meaning that it looks down through a hole on the pcb. This allows the board to be soldered as a single sided PCB.
 
 
