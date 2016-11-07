@@ -55,6 +55,12 @@ In this smoke test, we again see very good correlations between the MyPart senso
 
 In addition to being noisier, the noise floor for MyPart 0 also seemed to be inconsistent. The noise floor for MyPart 0 increased before this test, and the voltage cutoff for a sensed particle had to be increased accordingly. As a result, MyPart 0 saw less particles compared to MyPart 1 and 2, but still showed good correlation versus the MetOne.
 
+## Smoke Test results vs Dylos DC1100 Pro 
+
+![with dylos](https://github.com/rutian/MyPart/blob/master/images/tests/smoke_test_dylos_edited)
+
+In both of the previous smoke tests, the Dylos DC1100 Pro was tested alongside the MyPart sensors and the MetOne. There is a characteristic bend in the curve of the Dylos data when plotted against the MetOne and the multiple MyPart sensors. Tim Dye of Sonoma Technologies suggested that this was due to the Dylos switching to a different internal calibration curve at higher particle concentrations. Similar behavior was observed in our other smoke tests. 
+
 
 ##PSL Beads voltage threshold test
 
