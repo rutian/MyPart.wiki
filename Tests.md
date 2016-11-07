@@ -24,8 +24,7 @@ We ran two tests with smoke in our testing chamber to find the correlation betwe
 
 Device 1 | Device 2 | R^2 | slope
 --- | --- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+MetOne | MyPart 0 | 0.99074 | 0.016
 
 We see very strong correlation between the three MyPart sensors and the MetOne. In addition, we see very strong inter-device correlations between the MyPart sensors.
 
