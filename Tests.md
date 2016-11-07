@@ -88,13 +88,26 @@ Sample locations include:
 * An old classroom building.
 
 ![outdoor](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor.png)
+
+Device 1 | Device 2 | r^2 | slope
+--- | --- | --- | ---
+MetOne | MyPart 0 | 0.663 | 0.0134
+MetOne | MyPart 1 | 0.889 | 0.0368
+MetOne | MyPart 2 | 0.905 | 0.0433
+Dylos  | MyPart 0 | 0.651 | 0.0439
+Dylos  | MyPart 1 | 0.959 | 0.1227
+Dylos  | MyPart 2 | 0.951 | 0.1435
+MyPart 0 | MyPart 1 | 0.630 | 2.84
+MyPart 0 | MyPart 2 | 0.754 | 3.23
+MyPart 1 | MyPart 2 | 0.922 | 1.1545
+
 ![outdoor normalized](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor_normalized.png)
 
+As expected, the correlation was not as good as the data from the chamber, 
+good, not as good as chamb
 
 ![outdoor large](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor_large.png)
-Unfortunately, the extremely high voltage threshold we chose for identifying large particles did not yield a good correlation with the MetOne. 
-However, the Dylos does yield a good correlation versus the MetOne.  
-This suggests that the threshold for what is considered a large particle should be lowered to better balance the amount of particles sensed versus how sure we are that it is a large particle. 
+Unfortunately, the extremely high voltage threshold we chose for identifying large particles did not yield a good correlation with the MetOne. However, the Dylos does yield a good correlation versus the MetOne.  This suggests that the threshold for what is considered a large particle can be lowered to better balance the amount of particles sensed versus how sure we are that it is a large particle. 
 
 
 ## Discussion
