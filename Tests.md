@@ -99,3 +99,9 @@ This suggests that the threshold for what is considered a large particle should 
 
 
 ## Future Tests
+
+* More outdoor tests, testing with a lower voltage cutoff for large particles.
+* Indoor ambient particle test (run test for whole day, sampling every 10 minutes)
+* Multiple color shells and measure light level
+    * Since the optical particle counter can be affected by ambient light, it’s important to block as much as possible from getting inside the sensor.  Black PLA does a good job of this, however it is possible that other colors may not be as effective.  
+
