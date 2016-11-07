@@ -93,8 +93,11 @@ Sample locations include:
 
 ![outdoor large](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor_large.png)
 Unfortunately, the extremely high voltage threshold we chose for identifying large particles did not yield a good correlation with the MetOne. 
+However, the Dylos does yield a good correlation versus the MetOne.  
 This suggests that the threshold for what is considered a large particle should be lowered to better balance the amount of particles sensed versus how sure we are that it is a large particle. 
 
+
+## Discussion
 
 
 
