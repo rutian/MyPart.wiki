@@ -103,8 +103,10 @@ MyPart 1 | MyPart 2 | 0.922 | 1.1545
 
 ![outdoor normalized](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor_normalized.png)
 
-As expected, the correlation was not as good as the data from the chamber, 
-good, not as good as chamb
+Compared to the test chamber experiments, we see lower, but still good correlation between Myparts 1 and 2 vs the MetOne and the Dylos. At these lower concentrations, MyPart 0 did not perform as well for the reasons discussed previously (r^2 of .65 and 0.66 vs the MetOne and Dylos respectively). The r^2 tended to be higher between the MyPart and the Dylos compared to the MyPart and MetOne. This is likely due to the fact that when less particles are counted by the MyPart at these lower concentration    , and that   absolute number of particle sseen is less… harder to guess. words
+
+
+The normalized data plot shows only MyPart sensors 1 and 2, and is normalized to the Dylos all counts data. 
 
 ![outdoor large](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor_large.png)
 Unfortunately, the extremely high voltage threshold we chose for identifying large particles did not yield a good correlation with the MetOne. However, the Dylos does yield a good correlation versus the MetOne.  This suggests that the threshold for what is considered a large particle can be lowered to better balance the amount of particles sensed versus how sure we are that it is a large particle. 
@@ -112,12 +114,17 @@ Unfortunately, the extremely high voltage threshold we chose for identifying lar
 
 ## Discussion
 
+MyPart sensors 1 and 2 saw roughly 20-25 times less the amount of particles seen by the MetOne in both indoor and outdoor tests. 
+
+The major improvement that should be made to the MyPart sensors is improving the analog front end, which would likely increase sensitivity as well as reduce the inconsistencies between sensors. This could be a good place to start.  Another way of increasing the accuracy of the MyPart, especially at lower concentrations, is to explore adaptive sampling. When the particle concentration is high, the MyPart sensor can sense this after a few seconds of sampling, and terminate sampling early. Conversely, if the particle concentration is low, the MyPart can integrate for a longer period of time. The data gathered would be normalized based on the integration time. With the adaptive sampling technique, we can find a more optimal balance between accuracy and battery consumption. 
+
+Please see <https://github.com/rutian/MyPart/wiki/Potential-Improvements> for a list of other potential improvements.
 
 
 ## Future Tests
-
 * More outdoor tests, testing with a lower voltage cutoff for large particles.
-* Indoor ambient particle test (run test for whole day, sampling every 10 minutes)
+* testing in more challenging lighting conditions to test the amount of ambient light rejection.
+* Indoor ambient particle test (run test for whole day, sampling every 10 minutes). 
 * Multiple color shells and measure light level
     * Since the optical particle counter can be affected by ambient light, it’s important to block as much as possible from getting inside the sensor.  Black PLA does a good job of this, however it is possible that other colors may not be as effective.  
 
