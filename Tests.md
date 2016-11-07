@@ -123,8 +123,8 @@ Please see <https://github.com/rutian/MyPart/wiki/Potential-Improvements> for a 
 
 ## Future Tests
 * More outdoor tests, testing with a lower voltage cutoff for large particles.
-* testing in more challenging lighting conditions to test the amount of ambient light rejection.
+* Testing in more challenging lighting conditions to test the amount of ambient light rejection.
 * Indoor ambient particle test (run test for whole day, sampling every 10 minutes). 
-* Multiple color shells and measure light level
+* Multiple color shells and measure light level.
     * Since the optical particle counter can be affected by ambient light, it’s important to block as much as possible from getting inside the sensor.  Black PLA does a good job of this, however it is possible that other colors may not be as effective.  
 
