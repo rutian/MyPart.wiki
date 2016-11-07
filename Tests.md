@@ -22,7 +22,7 @@ We ran two tests with smoke in our testing chamber to find the correlation betwe
 
 ![smoke test 1](https://github.com/rutian/MyPart/blob/master/images/tests/smokeTest1_edited.png)
 
-Device 1 | Device 2 | R^2 | slope
+Device 1 | Device 2 | r^2 | slope
 --- | --- | --- | ---
 MetOne | MyPart 0 | 0.99074 | 0.016
 MetOne | MyPart 1 | 0.99657 | 0.0465
@@ -40,7 +40,15 @@ Sensor 0 is seeing only 30-40% of the particles seen by the sensors 1 and 2. Of 
 ## Smoke Test 2 Results
 
 ![smoke test 2](https://github.com/rutian/MyPart/blob/master/images/tests/smokeTest2_edited.png)
-[table]
+
+Device 1 | Device 2 | r^2 | slope
+--- | --- | --- | ---
+MetOne | MyPart 0 | 0.98355 | 0.0094
+MetOne | MyPart 1 | 0.99355 | .0442
+MetOne | MyPart 2 | 0.98992 | .04
+MyPart 0 | MyPart 1 | 0.99403 | 4.6847
+MyPart 0 | MyPart 2 | 0.99484 | 4.2443
+MyPart 1 | MyPart 2 | 0.99684 | 0.9047
 
 In this smoke test, we again see very good correlations between the MyPart sensors and the MetOne, as well as between other MyPart sensors. 
 
@@ -65,7 +73,6 @@ Using the results here, we set the voltage threshold for a large particle to be 
 Since factors such as ambient light can affect the readings of optical particle counters, it is important to validate effectiveness in real world environments with varied lighting conditions.  Testing in these environments is less controlled, but more representative of real use cases.    
 
 We brought the same set of sensors (MyPart 0-2, Dylos, MetOne) on a series of tests outside the lab.  We carried them to various locations, some indoors in other buildings, some outdoors.  At each location, we gathered two data samples using the same automated testing setup as the previous tests, and recorded the conditions.  
-
 
 
 Sample locations include:
