@@ -1,7 +1,5 @@
 Below we detail some preliminary tests conducted on three MyPart prototypes:
 
-***
-
 ##Outline
 
 * Smoke tests overview
@@ -13,15 +11,12 @@ Below we detail some preliminary tests conducted on three MyPart prototypes:
 * Outdoor test 
 * Future Tests
 
-***
-
 ## Smoke Tests Overview
 
 One of the particle sources we tested our sensors with was wood smoke. The size distribution for burning wood tends to be in the sub-micron range, which is particularly important to sense accurately with respect to human health. In addition, these particles are easy to generate and decay naturally after being injected into our chamber, which allows us to collect a large amount of data across a broad range of concentrations. 
 
 We ran two tests with smoke in our testing chamber to find the correlation between MyPart sensors and commercial sensors.  To produce smoke, we set fire to a wooden skewer, blow the flame out, then waft a small quantity of smoke into the chamber before sealing the lid. A set of fans inside the chamber mix the particulates.  The sensors run an automated test sequence, all sampling once every minute, until the particles in the chamber decay to ambient concentrations.
 
-***
 
 ## Smoke Test 1 Results
 
@@ -32,7 +27,6 @@ We see very strong correlation between the three MyPart sensors and the MetOne. 
 
 Sensor 0 is seeing only 30-40% of the particles seen by the sensors 1 and 2. Of the three sensors fabricated, sensor 0 also had the highest noise floor. Though the source of the higher noise is currently unknown, it is likely the cause of the decreased sensitivity. 
 
-*** 
 
 ## Smoke Test 2 Results
 
