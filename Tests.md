@@ -37,3 +37,11 @@ In this smoke test, we again see very good correlations between the MyPart senso
 
 
 In addition to being noisier, the noise floor for MyPart 0 also seemed to be inconsistent. The noise floor for MyPart 0 increased before this test, and the voltage cutoff for a sensed particle had to be increased accordingly. As a result, MyPart 0 saw less particles compared to MyPart 1 and 2, but still showed good correlation versus the MetOne.
+
+
+##PSL Beads voltage threshold test
+
+In this test, the raw voltage readings of the three MyPart sensors were recorded when the chamber was filled with 0.5 um PSL beads, and also for when the chamber was filled with 3.0um PSL beads. The data was analyzed in Matlab, and the number and amplitude of the peaks were found using the built-in `findpeaks` function. Below, we plot the voltage distribution for each sensor, with the distributions for both particle sizes on each plot. 
+
+![PSL MyParts](../../images/psl_myparts.png)
+
