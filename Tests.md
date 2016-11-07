@@ -7,8 +7,8 @@ Below we detail some preliminary tests conducted on three MyPart prototypes.
 * Smoke test 2
 * PSL sanity check
 * PSL voltage threshold test
-* Outdoor test overview
-* Outdoor test 
+* Real World Test
+* Discussion
 * Future Tests
 
 ## Smoke Tests Overview
@@ -20,7 +20,7 @@ We ran two tests with smoke in our testing chamber to find the correlation betwe
 
 ## Smoke Test 1 Results
 
-[plot]
+![smoke test 1](https://github.com/rutian/MyPart/blob/master/images/tests/smokeTest1_edited.png)
 [Table]
 
 We see very strong correlation between the three MyPart sensors and the MetOne. In addition, we see very strong inter-device correlations between the MyPart sensors.
@@ -30,7 +30,7 @@ Sensor 0 is seeing only 30-40% of the particles seen by the sensors 1 and 2. Of 
 
 ## Smoke Test 2 Results
 
-[plot]
+![smoke test 2](https://github.com/rutian/MyPart/blob/master/images/tests/smokeTest2_edited.png)
 [table]
 
 In this smoke test, we again see very good correlations between the MyPart sensors and the MetOne, as well as between other MyPart sensors. 
@@ -51,7 +51,24 @@ These plots show one source of ambiguity for optical particle counter particle s
 
 Using the results here, we set the voltage threshold for a large particle to be at 3 volts to use for our first outdoor test. By setting such a high threshold, the particles sensed as large particles are likely to be actual large particles. However, the amount of large particles detected is sacrificed.
 
-## Outdoor Test
+## Real World Tests
+
+Since factors such as ambient light can affect the readings of optical particle counters, it is important to validate effectiveness in real world environments with varied lighting conditions.  Testing in these environments is less controlled, but more representative of real use cases.    
+
+We brought the same set of sensors (MyPart 0-2, Dylos, MetOne) on a series of tests outside the lab.  We carried them to various locations, some indoors in other buildings, some outdoors.  At each location, we gathered two data samples using the same automated testing setup as the previous tests, and recorded the conditions.  
+
+
+
+Sample locations include:
+* Near a group of restaurants
+* A grassy field.
+* Inside a library. 
+* Next to a busy road. 
+* An old classroom building.
+
+![outdoor](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor.png)
+![outdoor](https://github.com/rutian/MyPart/blob/master/images/tests/outdoor_normalized.png)
+
 
 
 ## Future Tests
