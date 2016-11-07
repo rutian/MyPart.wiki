@@ -1,4 +1,4 @@
-Below we detail some preliminary tests conducted on three MyPart prototypes:
+Below we detail some preliminary tests conducted on three MyPart prototypes.
 
 ##Outline
 
