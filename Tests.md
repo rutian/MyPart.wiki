@@ -45,3 +45,13 @@ In this test, the raw voltage readings of the three MyPart sensors were recorded
 
 ![PSL MyParts](https://github.com/rutian/MyPart/blob/master/images/tests/psl_myparts.png)
 
+Though there is an overlap between the distribution of the two particle sizes. (the 50th percentile for the large particles corresponds to roughly the 90th percentile for the large particles for all three sensors), there is a difference in the signal response for the two sizes of particles. 
+
+These plots show one source of ambiguity for optical particle counter particle sizing. Though an extremely high voltage peak likely corresponds to a large particle, a lower voltage peak could be a result of a small particle striking the laser at the center or from a larger particle striking the laser slightly off axis.   Because we are trying to extract particle size information from intensity of light scattered, other sources of ambiguity include the composition, color, and shape of particle.  However, the difference in the distribution suggests that some amount of sizing information can still be recovered.
+
+Using the results here, we set the voltage threshold for a large particle to be at 3 volts to use for our first outdoor test. By setting such a high threshold, the particles sensed as large particles are likely to be actual large particles. However, the amount of large particles detected is sacrificed.
+
+## Outdoor Test
+
+
+## Future Tests
