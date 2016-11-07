@@ -92,10 +92,10 @@ Sample locations include:
 Device 1 | Device 2 | r^2 | slope
 --- | --- | --- | ---
 MetOne | MyPart 0 | 0.663 | 0.0134
-MetOne | MyPart 1 | 0.889 | 0.0368
-MetOne | MyPart 2 | 0.905 | 0.0433
 Dylos  | MyPart 0 | 0.651 | 0.0439
+MetOne | MyPart 1 | 0.889 | 0.0368
 Dylos  | MyPart 1 | 0.959 | 0.1227
+MetOne | MyPart 2 | 0.905 | 0.0433
 Dylos  | MyPart 2 | 0.951 | 0.1435
 MyPart 0 | MyPart 1 | 0.630 | 2.84
 MyPart 0 | MyPart 2 | 0.754 | 3.23
