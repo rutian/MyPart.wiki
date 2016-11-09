@@ -114,9 +114,9 @@ Unfortunately, the extremely high voltage threshold we chose for identifying lar
 
 ## Discussion
 
-MyPart sensors 1 and 2 saw roughly 20-25 times less the amount of particles seen by the MetOne in both indoor and outdoor tests. 
+MyPart sensors 1 and 2 saw roughly 20-25 times less the amount of particles seen by the MetOne in both indoor and outdoor tests. Though MetOne has higher resolution than the MyPart, it is not necessarily required for measuring particles in ambient environments. (One of the applications of the MetOne HHPC-6 is to monitor the cleanliness of cleanrooms).
 
-The major improvement that should be made to the MyPart sensors is improving the analog front end, which would likely increase sensitivity as well as reduce the inconsistencies between sensors. This could be a good place to start.  Another way of increasing the accuracy of the MyPart, especially at lower concentrations, is to explore adaptive sampling. When the particle concentration is high, the MyPart sensor can sense this after a few seconds of sampling, and terminate sampling early. Conversely, if the particle concentration is low, the MyPart can integrate for a longer period of time. The data gathered would be normalized based on the integration time. With the adaptive sampling technique, we can find a more optimal balance between accuracy and battery consumption. 
+The major improvement that should be made to the MyPart sensors is improving the analog front end, which would likely increase sensitivity as well as reduce the inconsistencies between sensors. [This](http://www.ti.com/tool/tida-00378) could be a good place to start.  Another way of increasing the accuracy of the MyPart, especially at lower concentrations, is to explore adaptive sampling. When the particle concentration is high, the MyPart sensor can sense this after a few seconds of sampling, and terminate sampling early. Conversely, if the particle concentration is low, the MyPart can integrate for a longer period of time. The data gathered would be normalized based on the integration time. With the adaptive sampling technique, we can find a more optimal balance between accuracy and battery consumption. 
 
 Please see <https://github.com/rutian/MyPart/wiki/Potential-Improvements> for a list of other potential improvements.
 
