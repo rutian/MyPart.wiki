@@ -19,8 +19,8 @@ Many improvements can still be made on the sensor:
 ## Other thoughts
 * Adaptive sampling? (sample more when particle concentration is low to get a better reading), sample less when it is extra high) - optimizing for accuracy/power consumption
 * Fully laser cut assembly for the air flow channel? Since most features are straight extrusions
-* Redesigning the air flow channel around a small diaphragm pump (those used in . Could allow for even tighter packing density, as the pump could pull the air through smaller orifices, removing the need for more complex flow geometries to block out ambient light.
-* Diaphragm pump could also be much cheaper than the fan currently used, as they are used frequently in blood pressure monitors.
+* Redesigning the air flow channel around a small diaphragm pump (those used in blood pressure monitors). Could allow for even tighter packing density, as the pump could pull the air through smaller orifices, removing the need for more complex flow geometries to block out ambient light.
+* Diaphragm pump could maybe be cheaper than the fan currently used, as they are used frequently in blood pressure monitors.
 
 
 
