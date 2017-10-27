@@ -1,6 +1,6 @@
 Below we detail some preliminary tests conducted on three MyPart prototypes. 
 
-##Outline
+## Outline
 
 * Smoke tests overview
 * Smoke test 1
