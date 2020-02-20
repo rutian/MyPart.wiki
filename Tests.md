@@ -61,7 +61,7 @@ In addition to being noisier, the noise floor for MyPart 0 also seemed to be inc
 In both of the previous smoke tests, the Dylos DC1100 Pro was tested alongside the MyPart sensors and the MetOne. There is a characteristic bend in the curve of the Dylos data when plotted against the MetOne and the multiple MyPart sensors. Tim Dye of Sonoma Technologies suggested that this was due to the Dylos switching to a different internal calibration curve at higher particle concentrations. Similar behavior was observed in our other smoke tests. 
 
 
-##PSL Beads voltage threshold test
+## PSL Beads voltage threshold test
 
 In this test, the raw voltage readings of the three MyPart sensors were recorded when the chamber was filled with 0.5um PSL beads, and also for when the chamber was filled with 3.0um PSL beads. The data was analyzed in Matlab, and the number and amplitude of the peaks were found using the built-in `findpeaks` function. Below, we plot the voltage distribution for each sensor, with the distributions for both particle sizes on each plot. 
 
